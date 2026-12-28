@@ -18,18 +18,37 @@
       -webkit-font-smoothing: antialiased;
     }
     body {
-      background-image:
-        linear-gradient(180deg, rgba(9, 9, 13, 0.62) 0%, rgba(9, 9, 13, 0.78) 50%, rgba(9, 9, 13, 0.94) 100%),
-        url("../assets/promo-0.9.0.webp");
-      background-position: center top, center center;
-      background-size: cover, cover;
-      background-repeat: no-repeat, no-repeat;
-      background-attachment: fixed, fixed;
+      position: relative;
+      background-color: #09090d;
+    }
+    .bg-img {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      opacity: 0.45;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .bg-vignette {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, rgba(9, 9, 13, 0.35) 0%, rgba(9, 9, 13, 0.58) 55%, rgba(9, 9, 13, 0.88) 100%);
+      z-index: 0;
+      pointer-events: none;
     }
     a { color: #d4c4ff; text-decoration: none; }
     a:hover { text-decoration: underline; }
 
     .wrap {
+      position: relative;
+      z-index: 1;
       max-width: 880px;
       margin: 0 auto;
       padding: 28px 24px 56px;
@@ -209,6 +228,8 @@
   </style>
 </head>
 <body>
+  <img class="bg-img" src="../assets/promo-0.9.0-bg.jpg" alt="">
+  <div class="bg-vignette"></div>
   <div class="wrap">
     <div class="topbar">
       <div class="brand">SOLBREAKER</div>

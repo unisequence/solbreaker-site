@@ -70,7 +70,8 @@
       "footer.disclaimer": "Независимый открытый проект, не связан с Wargaming",
       "footer.releases": "Все релизы",
       "footer.changelog": "История изменений",
-      "footer.bug": "Сообщить об ошибке"
+      "footer.bug": "Сообщить об ошибке",
+      "footer.support": "Поддержать автора"
     },
     en: {
       "nav.features": "Features",
@@ -142,7 +143,8 @@
       "footer.disclaimer": "Independent open-source project, not affiliated with Wargaming",
       "footer.releases": "All releases",
       "footer.changelog": "Changelog",
-      "footer.bug": "Report a bug"
+      "footer.bug": "Report a bug",
+      "footer.support": "Support the author"
     }
   };
 

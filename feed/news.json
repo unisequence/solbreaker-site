@@ -2,10 +2,28 @@
   "format": 1,
   "items": [
     {
+      "id": "solbreaker-0.9.3",
+      "pub_date": "2026-12-30T06:00:00Z",
+      "expires_at": "2027-02-20T00:00:00Z",
+      "popup": true,
+      "show_times": 1,
+      "category": "release",
+      "link": "https://solbreaker.dev/news/0.9.3.html",
+      "image": "https://solbreaker.dev/assets/promo-0.9.3.webp",
+      "title": {
+        "ru": "Solbreaker 0.9.3 — Нулёвка 2.0, задачи, Премиум, ×2 и фиксы QA",
+        "en": "Solbreaker 0.9.3 — Zero-Start 2.0, Daily Quests, Premium, ×2 & QA Fixes"
+      },
+      "description": {
+        "ru": "Обновлённая «нулёвка» с 3 стартовыми танками, нативные ежедневные и недельные задачи (15 типов), Премиум-аккаунт (+50% к опыту и серебру), бонус ×2 за первую победу, устойчивый автовход, починенные .glb/.obj и покраска в 3D-мастерской, плюс пачка фиксов по итогам 9-часового прогона.",
+        "en": "Overhauled Zero-Start with 3 Tier I starters, native daily & weekly quests (15 types), Premium Account (+50% XP/credits), daily ×2 first-victory bonus, persistent auto-login, fixed .glb/.obj baking and PBR tinting in the 3D Workshop, plus a full QA bugfix sweep."
+      }
+    },
+    {
       "id": "solbreaker-0.9.2",
       "pub_date": "2026-12-29T15:00:00Z",
       "expires_at": "2027-02-15T00:00:00Z",
-      "popup": true,
+      "popup": false,
       "show_times": 1,
       "category": "release",
       "link": "https://solbreaker.dev/news/0.9.2.html",

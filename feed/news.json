@@ -2,10 +2,28 @@
   "format": 1,
   "items": [
     {
+      "id": "solbreaker-ny-2027",
+      "pub_date": "2026-12-31T07:00:00Z",
+      "expires_at": "2027-01-15T00:00:00Z",
+      "popup": true,
+      "show_times": 1,
+      "category": "news",
+      "link": "https://solbreaker.dev/news/new-year-2027.html",
+      "image": "https://solbreaker.dev/assets/promo-ny2027.webp",
+      "title": {
+        "ru": "С наступающим 2027 годом!",
+        "en": "Happy New Year 2027!"
+      },
+      "description": {
+        "ru": "Спасибо всем, кто играл, присылал баг-репорты, собирал танки в 3D-мастерской и сидел в чате. Ухожу на небольшой перерыв до 6 января — хорошо отдохните. После праздников посмотрим на выход WoT Blitz 12.0 и вернёмся к работе над 0.9.4.",
+        "en": "Thanks to everyone who played, sent bug reports, built tanks in the 3D Workshop, and hung out in chat. Taking a short break until January 6 — have a good holiday. After the break, we will check out WoT Blitz 12.0 and get back to 0.9.4."
+      }
+    },
+    {
       "id": "solbreaker-0.9.3",
       "pub_date": "2026-12-30T06:00:00Z",
       "expires_at": "2027-02-20T00:00:00Z",
-      "popup": true,
+      "popup": false,
       "show_times": 1,
       "category": "release",
       "link": "https://solbreaker.dev/news/0.9.3.html",

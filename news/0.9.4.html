@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solbreaker 0.9.4 — Changelog</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: #09090d;
+      color: #f3f2f7;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    body { position: relative; background-color: #09090d; }
+    .bg-img {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: center center;
+      opacity: 0.42; z-index: 0; pointer-events: none;
+    }
+    .bg-vignette {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      background: linear-gradient(180deg, rgba(9, 9, 13, 0.35) 0%, rgba(9, 9, 13, 0.62) 55%, rgba(9, 9, 13, 0.92) 100%);
+      z-index: 0; pointer-events: none;
+    }
+    a { color: #d4c4ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 28px 24px 56px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 18px; margin-bottom: 24px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .brand { font-weight: 700; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #f3f2f7; }
+    .lang-switch { display: flex; align-items: center; }
+    .lang-btn {
+      background: #12121a; border: 1px solid rgba(255, 255, 255, 0.12); color: #9b98a8;
+      font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 6px; cursor: pointer; margin-left: 6px;
+    }
+    .lang-btn.active { background: #d4c4ff; color: #0b0a10; border-color: #d4c4ff; }
+    .badge-row { margin-bottom: 14px; }
+    .badge {
+      display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+      margin-right: 8px; margin-bottom: 6px; vertical-align: middle;
+    }
+    .badge-green { color: #34d399; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(52, 211, 153, 0.28); }
+    .badge-muted { color: #9b98a8; background: #12121a; border: 1px solid rgba(255, 255, 255, 0.1); }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; }
+    .lead { color: #c7c3d8; font-size: 17px; margin: 0 0 26px; max-width: 720px; }
+    .section {
+      background: rgba(16, 16, 24, 0.84); border: 1px solid rgba(255, 255, 255, 0.085);
+      border-radius: 14px; padding: 20px 22px; margin-bottom: 16px;
+    }
+    .section-tag {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: #d4c4ff; margin-bottom: 6px;
+    }
+    h2 { margin: 0 0 10px; font-size: 20px; line-height: 1.3; }
+    p { margin: 0 0 10px; color: #d4d1e2; }
+    ul { margin: 0; padding-left: 20px; color: #d4d1e2; }
+    li { margin-bottom: 7px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px; background: rgba(212, 196, 255, 0.12);
+      border: 1px solid rgba(212, 196, 255, 0.2); border-radius: 5px;
+      padding: 1px 6px; color: #e4ddff;
+    }
+    .actions { margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 10px;
+      font-size: 14px; font-weight: 600; margin-right: 10px; margin-bottom: 10px;
+    }
+    .btn-primary { background: #d4c4ff; color: #0b0a10; }
+    .btn-primary:hover { background: #e2d6ff; text-decoration: none; }
+    .btn-ghost { background: #12121a; color: #f3f2f7; border: 1px solid rgba(255, 255, 255, 0.15); }
+    .btn-ghost:hover { background: #1a1a26; text-decoration: none; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <img class="bg-img" src="../assets/promo-0.9.4-bg.jpg" alt="">
+  <div class="bg-vignette"></div>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">SOLBREAKER</div>
+      <div class="lang-switch">
+        <button id="btn-ru" class="lang-btn active" type="button" onclick="setLang('ru')">RU</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <!-- RU -->
+    <div id="content-ru">
+      <div class="badge-row">
+        <span class="badge badge-green">v0.9.4</span>
+        <span class="badge badge-muted">Blitz 11.22.0.1379</span>
+        <span class="badge badge-muted">02.01.2027</span>
+      </div>
+
+      <h1>Объект 430У, навигация ботов на Rust и стабильные 15×15</h1>
+      <p class="lead">
+        Добавили 7-ю ветку из WoT PC (Об. 430 → Об. 430У), перевели навигацию и raycast ботов на Rust,
+        зашили реальные тепловые карты игроков на 32 карты, прокачали ближний бой ИИ и разогнали сервер под 30 танков.
+      </p>
+
+      <div class="section">
+        <div class="section-tag">Техника WoT PC</div>
+        <h2>Ветка СССР Объект 430 → Объект 430У</h2>
+        <ul>
+          <li><strong>Новая 7-я ветка импорта:</strong> <code>Объект 430</code> и <code>Объект 430У</code> (<code>ussr-430u</code>, ветка над Т-44, звук 122 мм, стоковые модули, привязка катков к костям и разделённая маска отката ствола).</li>
+          <li><strong>Улучшения импортёра:</strong> сохранение кэша <code>.pkg</code> (галочка в интерфейсе и <code>SOLBREAKER_KEEP_WOT_CACHE=1</code>), автопоиск <code>DepotDownloader</code> в <code>PATH</code> и подхват <code>shared_content</code>.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-tag">Навигация и ИИ ботов</div>
+        <h2>Rust-навигация, реальные тепловые карты и новый ближний бой</h2>
+        <ul>
+          <li><strong>Перенос навигации в Rust:</strong> растеризация сетки быстрее в 12×, поля ориентиров в 22×, экспорт OBJ-коллизий в 5×, клеточный A* и раздельные clearance-сетки под габариты ЛТ/СТ/ТТ (−40% столкновений союзников).</li>
+          <li><strong>Тепловые карты реальных игроков:</strong> встроены маршруты и позиции на 32 карты Blitz с привязкой к линии фронта.</li>
+          <li><strong>Боевой ИИ и язык тела:</strong> умный отворот башни только на толстых коробках (≥140 мм), прикрытие лючка пушкой вблизи, реактивные мансы под чужой ствол, переключение на ОФ/HESH по картону, выстрелы в каток, таран по массе, клинч (facehug / sidehug ПТ), байт на выстрел и прикрытие шотного союзника корпусом.</li>
+          <li><strong>Анти-застревание:</strong> проезд через разрушаемые объекты, выход из тупиковых карманов, сохранение прогресса захвата и торможение перед встречными объездами.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-tag">Производительность и фиксы</div>
+        <h2>Стабильные 15×15 и точечные исправления</h2>
+        <ul>
+          <li><strong>Сервер 15 на 15:</strong> 3× ускорение Python-цикла движения, разнесённый по фазам пересчёт засвета, ускорение лучей видимости в Rust, прогрев каталога ботов и <code>CSafeLoader</code> — бои 30 танков идут ровно в <code>1.000×</code> реального времени.</li>
+          <li><strong>Исправления:</strong> починена покупка техники за кредиты (<code>#41</code>), снятие готовности (<code>cmd 403</code>) в тренкомнате, разблокировка корня <code>AC Wedge</code> в стартовом режиме, баннер Премиума <code>Banner+50</code> и SSO-редиректы новостей.</li>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/unisequence/Solbreaker/releases/tag/v0.9.4">Скачать v0.9.4</a>
+        <a class="btn btn-ghost" href="https://t.me/solbreaker_dev">Канал @solbreaker_dev</a>
+        <a class="btn btn-ghost" href="https://solbreaker.dev">solbreaker.dev</a>
+      </div>
+    </div>
+
+    <!-- EN -->
+    <div id="content-en" class="hidden">
+      <div class="badge-row">
+        <span class="badge badge-green">v0.9.4</span>
+        <span class="badge badge-muted">Blitz 11.22.0.1379</span>
+        <span class="badge badge-muted">2027-01-02</span>
+      </div>
+
+      <h1>Object 430U, Rust Bot Navigation &amp; Smooth 15v15</h1>
+      <p class="lead">
+        Added the 7th WoT PC branch (Object 430 → Object 430U), moved bot navigation and ray queries into Rust,
+        bundled real-player heatmaps across 32 maps, upgraded CQC bot behavior, and tuned 15v15 arenas to hold 1.000× real-time.
+      </p>
+
+      <div class="section">
+        <div class="section-tag">WoT PC Vehicles</div>
+        <h2>USSR Object 430 → Object 430U Branch</h2>
+        <ul>
+          <li><strong>7th WoT PC import branch:</strong> <code>Object 430</code> and <code>Object 430U</code> (<code>ussr-430u</code> above T-44 with 122 mm gun sound, stock modules, bone-bound roadwheels, and split recoil mantlet).</li>
+          <li><strong>Importer upgrades:</strong> optional <code>.pkg</code> cache retention (GUI checkbox and <code>SOLBREAKER_KEEP_WOT_CACHE=1</code>), <code>DepotDownloader</code> lookup in <code>PATH</code>, and <code>shared_content</code> packaging support.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-tag">Navigation &amp; Bot AI</div>
+        <h2>Rust Navigation, Real-Player Heatmaps &amp; CQC Combat</h2>
+        <ul>
+          <li><strong>Rust navigation core:</strong> 12× faster grid rasterization, 22× faster landmark Dijkstra, 5× faster OBJ collision export, directed cell A*, and per-hull clearance grids for LT/MT/HT (−40% ally collisions).</li>
+          <li><strong>Real-player heatmaps:</strong> bundled tactical route heatmaps across 32 Blitz maps, gated by frontline progress.</li>
+          <li><strong>Combat AI &amp; body language:</strong> armor-aware turret angling (≥140 mm boxy turrets only), close-range cupola gun-blocking, reactive hull wiggles tied to enemy aim/reload, HE/HESH switching on soft armor, track shots, opportunistic mass ramming, facehug/sidehug clinch, heavy bait peeks, and ally bodyblocking.</li>
+          <li><strong>Navigation hardening:</strong> crushable prop routing, dead-end pocket escape, capture preservation, and oncoming pullout braking.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-tag">Performance &amp; Fixes</div>
+        <h2>15v15 Optimization &amp; Bugfixes</h2>
+        <ul>
+          <li><strong>15v15 real-time pacing:</strong> 3× faster Python drive loop, phase-staggered spotting rechecks for 30-tank battles, faster Rust visibility rays, bot catalog prewarming, and YAML <code>CSafeLoader</code>.</li>
+          <li><strong>Bugfixes:</strong> fixed vehicle purchase for credits (<code>#41</code>), training room <code>Not Ready</code> (<code>cmd 403</code>), <code>AC Wedge</code> root unlock in starter mode, Premium <code>Banner+50</code> blur, and popup news SSO redirects.</li>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/unisequence/Solbreaker/releases/tag/v0.9.4">Download v0.9.4</a>
+        <a class="btn btn-ghost" href="https://t.me/solbreaker_dev">Telegram @solbreaker_dev</a>
+        <a class="btn btn-ghost" href="https://solbreaker.dev">solbreaker.dev</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.getElementById('content-ru').className = isEn ? 'hidden' : '';
+      document.getElementById('content-en').className = isEn ? '' : 'hidden';
+      document.getElementById('btn-ru').className = isEn ? 'lang-btn' : 'lang-btn active';
+      document.getElementById('btn-en').className = isEn ? 'lang-btn active' : 'lang-btn';
+    }
+    (function () {
+      var q = window.location.search || '';
+      if (q.indexOf('lang=en') !== -1) { setLang('en'); return; }
+      if (q.indexOf('lang=ru') !== -1) { setLang('ru'); return; }
+      var nav = (navigator.language || '').toLowerCase();
+      if (nav && nav.indexOf('ru') !== 0 && nav.indexOf('uk') !== 0 && nav.indexOf('be') !== 0 && nav.indexOf('kk') !== 0) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>

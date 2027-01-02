@@ -2,10 +2,28 @@
   "format": 1,
   "items": [
     {
+      "id": "solbreaker-0.9.4",
+      "pub_date": "2027-01-02T09:00:00Z",
+      "expires_at": "2027-03-01T00:00:00Z",
+      "popup": true,
+      "show_times": 1,
+      "category": "release",
+      "link": "https://solbreaker.dev/news/0.9.4.html",
+      "image": "https://solbreaker.dev/assets/promo-0.9.4.webp",
+      "title": {
+        "ru": "Solbreaker 0.9.4 — Об. 430У, навигация ботов на Rust и 15×15",
+        "en": "Solbreaker 0.9.4 — Object 430U, Rust Bot Nav & 15v15 Perf"
+      },
+      "description": {
+        "ru": "Добавлена 7-я ветка из WoT PC (Объект 430 -> Объект 430У), перенесена навигация ботов в Rust (−40% столкновений), встроены реальные тепловые карты на 32 карты, переработан боевой ИИ (прикрытие лючка, таран, клинч, байт, ОФ в картон, выстрелы в каток) и оптимизирован 15×15 до стабильных 1.0×.",
+        "en": "Added the 7th WoT PC branch (Object 430 -> Object 430U), ported bot navigation to Rust (−40% ally collisions), bundled real-player heatmaps for 32 maps, upgraded bot CQC combat (cupola gun-blocking, ramming, clinch, bait peeks, soft-target HE, track shots), and optimized 15v15 battles to hold 1.0× real-time."
+      }
+    },
+    {
       "id": "solbreaker-ny-2027",
       "pub_date": "2026-12-31T07:00:00Z",
       "expires_at": "2027-01-15T00:00:00Z",
-      "popup": true,
+      "popup": false,
       "show_times": 1,
       "category": "news",
       "link": "https://solbreaker.dev/news/new-year-2027.html",

@@ -8,7 +8,7 @@
       "nav.releases": "Релизы",
       "hero.title": "Свой сервер WoT&nbsp;Blitz<br>на твоём компьютере",
       "hero.lead": "Все танки, 1078 камуфляжей и 56 обвесов открыты с первого запуска. Играй 7×7 с ботами или друзьями, тестируй песочницу с полётами и ставь моды <code>.sbpack</code> — обычный Blitz останется нетронутым.",
-      "hero.download": "Скачать 0.9.3",
+      "hero.download": "Скачать 0.9.4",
       "hero.install": "Как установить",
       "hero.disk": "~25 ГБ на диске",
       "shot.launcher": "Лаунчер Solbreaker",
@@ -81,7 +81,7 @@
       "nav.releases": "Releases",
       "hero.title": "Run your own WoT Blitz<br>server locally",
       "hero.lead": "Every tank, 1,078 camouflages, and 56 attachments unlocked out of the box. Play 7v7 with bots or friends, try flight & sandbox tools, and install <code>.sbpack</code> mods without touching your Steam Blitz install.",
-      "hero.download": "Download 0.9.3",
+      "hero.download": "Download 0.9.4",
       "hero.install": "How to install",
       "hero.disk": "~25 GB disk space",
       "shot.launcher": "Solbreaker Launcher",
@@ -148,7 +148,7 @@
     }
   };
 
-  let latestTag = "0.9.3";
+  let latestTag = "0.9.4";
 
   function applyLang(lang) {
     const dict = I18N[lang] || I18N.ru;
